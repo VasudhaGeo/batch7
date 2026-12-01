@@ -1,4 +1,3 @@
-from prometheus_client import Summary
 import streamlit as st
 import pandas as pd
 
